@@ -1,0 +1,21 @@
+{
+  "name": "the-daily-brief",
+  "version": "1.0.0",
+  "description": "A personalized news reading desk with server-side aggregation and saved stories.",
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "private": true,
+  "dependencies": {
+    "lucide-react": "^1.85.0",
+    "mongodb": "^7.9.1",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
